@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="19" passed="19" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-15T14:14:49 IST" name="Surefire suite" finished-at="2026-12-15T14:14:49 IST" duration-ms="333">
+    <groups>
+    </groups>
+    <test started-at="2026-12-15T14:14:49 IST" name="Surefire test" finished-at="2026-12-15T14:14:49 IST" duration-ms="333">
+      <class name="com.ecommerce.tests.RegistrationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.RegistrationTest@2e4b8173]" started-at="2026-12-15T14:14:49 IST" name="setUp" finished-at="2026-12-15T14:14:49 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testBlankFieldsRegistration()[pri:1, instance:com.ecommerce.tests.RegistrationTest@2e4b8173]" started-at="2026-12-15T14:14:49 IST" name="testBlankFieldsRegistration" finished-at="2026-12-15T14:14:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBlankFieldsRegistration -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.RegistrationTest@2e4b8173]" started-at="2026-12-15T14:14:49 IST" name="setUp" finished-at="2026-12-15T14:14:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDuplicateEmailRegistration()[pri:2, instance:com.ecommerce.tests.RegistrationTest@2e4b8173]" started-at="2026-12-15T14:14:49 IST" name="testDuplicateEmailRegistration" finished-at="2026-12-15T14:14:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDuplicateEmailRegistration -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.RegistrationTest@2e4b8173]" started-at="2026-12-15T14:14:49 IST" name="setUp" finished-at="2026-12-15T14:14:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidEmailFormat()[pri:3, instance:com.ecommerce.tests.RegistrationTest@2e4b8173]" started-at="2026-12-15T14:14:49 IST" name="testInvalidEmailFormat" finished-at="2026-12-15T14:14:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidEmailFormat -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.RegistrationTest@2e4b8173]" started-at="2026-12-15T14:14:49 IST" name="setUp" finished-at="2026-12-15T14:14:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPasswordMismatch()[pri:4, instance:com.ecommerce.tests.RegistrationTest@2e4b8173]" started-at="2026-12-15T14:14:49 IST" name="testPasswordMismatch" finished-at="2026-12-15T14:14:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPasswordMismatch -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.RegistrationTest@2e4b8173]" started-at="2026-12-15T14:14:49 IST" name="setUp" finished-at="2026-12-15T14:14:49 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidRegistration()[pri:5, instance:com.ecommerce.tests.RegistrationTest@2e4b8173]" started-at="2026-12-15T14:14:49 IST" name="testValidRegistration" finished-at="2026-12-15T14:14:49 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidRegistration -->
+      </class> <!-- com.ecommerce.tests.RegistrationTest -->
+      <class name="com.ecommerce.tests.PaymentTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.PaymentTest@1622f1b]" started-at="2026-12-15T14:14:49 IST" name="setUp" finished-at="2026-12-15T14:14:49 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPaymentWithoutLogin()[pri:1, instance:com.ecommerce.tests.PaymentTest@1622f1b]" started-at="2026-12-15T14:14:49 IST" name="testPaymentWithoutLogin" finished-at="2026-12-15T14:14:49 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPaymentWithoutLogin -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.PaymentTest@1622f1b]" started-at="2026-12-15T14:14:49 IST" name="setUp" finished-at="2026-12-15T14:14:49 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPaymentWithoutProduct()[pri:2, instance:com.ecommerce.tests.PaymentTest@1622f1b]" started-at="2026-12-15T14:14:49 IST" name="testPaymentWithoutProduct" finished-at="2026-12-15T14:14:49 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPaymentWithoutProduct -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.PaymentTest@1622f1b]" started-at="2026-12-15T14:14:49 IST" name="setUp" finished-at="2026-12-15T14:14:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidPayment()[pri:3, instance:com.ecommerce.tests.PaymentTest@1622f1b]" started-at="2026-12-15T14:14:49 IST" name="testValidPayment" finished-at="2026-12-15T14:14:49 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidPayment -->
+      </class> <!-- com.ecommerce.tests.PaymentTest -->
+      <class name="com.ecommerce.tests.ProductsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.ProductsTest@72a7c7e0]" started-at="2026-12-15T14:14:49 IST" name="setUp" finished-at="2026-12-15T14:14:49 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testProductsDisplayed()[pri:1, instance:com.ecommerce.tests.ProductsTest@72a7c7e0]" started-at="2026-12-15T14:14:49 IST" name="testProductsDisplayed" finished-at="2026-12-15T14:14:49 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductsDisplayed -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.ProductsTest@72a7c7e0]" started-at="2026-12-15T14:14:49 IST" name="setUp" finished-at="2026-12-15T14:14:49 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSearchExistingProduct()[pri:2, instance:com.ecommerce.tests.ProductsTest@72a7c7e0]" started-at="2026-12-15T14:14:49 IST" name="testSearchExistingProduct" finished-at="2026-12-15T14:14:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchExistingProduct -->
+        <test-method signature="testSelectProductAndCartTotal()[pri:3, instance:com.ecommerce.tests.ProductsTest@72a7c7e0]" started-at="2026-12-15T14:14:49 IST" name="testSelectProductAndCartTotal" finished-at="2026-12-15T14:14:49 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSelectProductAndCartTotal -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.ProductsTest@72a7c7e0]" started-at="2026-12-15T14:14:49 IST" name="setUp" finished-at="2026-12-15T14:14:49 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSearchNonExistingProduct()[pri:4, instance:com.ecommerce.tests.ProductsTest@72a7c7e0]" started-at="2026-12-15T14:14:49 IST" name="testSearchNonExistingProduct" finished-at="2026-12-15T14:14:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchNonExistingProduct -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.ProductsTest@72a7c7e0]" started-at="2026-12-15T14:14:49 IST" name="setUp" finished-at="2026-12-15T14:14:49 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+      </class> <!-- com.ecommerce.tests.ProductsTest -->
+      <class name="com.ecommerce.tests.LogoutTest">
+        <test-method signature="testLogoutWithoutLogin()[pri:1, instance:com.ecommerce.tests.LogoutTest@3e92efc3]" started-at="2026-12-15T14:14:49 IST" name="testLogoutWithoutLogin" finished-at="2026-12-15T14:14:49 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogoutWithoutLogin -->
+        <test-method signature="testSuccessfulLogout()[pri:2, instance:com.ecommerce.tests.LogoutTest@3e92efc3]" started-at="2026-12-15T14:14:49 IST" name="testSuccessfulLogout" finished-at="2026-12-15T14:14:49 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSuccessfulLogout -->
+        <test-method signature="testAccessProtectedPageAfterLogout()[pri:3, instance:com.ecommerce.tests.LogoutTest@3e92efc3]" started-at="2026-12-15T14:14:49 IST" name="testAccessProtectedPageAfterLogout" finished-at="2026-12-15T14:14:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAccessProtectedPageAfterLogout -->
+      </class> <!-- com.ecommerce.tests.LogoutTest -->
+      <class name="com.ecommerce.tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.LoginTest@43301423]" started-at="2026-12-15T14:14:49 IST" name="setUp" finished-at="2026-12-15T14:14:49 IST" duration-ms="36" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testEmptyCredentials()[pri:1, instance:com.ecommerce.tests.LoginTest@43301423]" started-at="2026-12-15T14:14:49 IST" name="testEmptyCredentials" finished-at="2026-12-15T14:14:49 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyCredentials -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.LoginTest@43301423]" started-at="2026-12-15T14:14:49 IST" name="setUp" finished-at="2026-12-15T14:14:49 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidPassword()[pri:2, instance:com.ecommerce.tests.LoginTest@43301423]" started-at="2026-12-15T14:14:49 IST" name="testInvalidPassword" finished-at="2026-12-15T14:14:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidPassword -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.LoginTest@43301423]" started-at="2026-12-15T14:14:49 IST" name="setUp" finished-at="2026-12-15T14:14:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testUnregisteredEmail()[pri:3, instance:com.ecommerce.tests.LoginTest@43301423]" started-at="2026-12-15T14:14:49 IST" name="testUnregisteredEmail" finished-at="2026-12-15T14:14:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUnregisteredEmail -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.ecommerce.tests.LoginTest@43301423]" started-at="2026-12-15T14:14:49 IST" name="setUp" finished-at="2026-12-15T14:14:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin()[pri:4, instance:com.ecommerce.tests.LoginTest@43301423]" started-at="2026-12-15T14:14:49 IST" name="testValidLogin" finished-at="2026-12-15T14:14:49 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+      </class> <!-- com.ecommerce.tests.LoginTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
